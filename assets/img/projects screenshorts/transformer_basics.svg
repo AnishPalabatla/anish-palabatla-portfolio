@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#52505e"/>
+  <g fill="#9f6fe0">
+    <rect x="95" y="95" width="610" height="60" rx="15"/>
+    <rect x="95" y="195" width="610" height="60" rx="15"/>
+    <rect x="95" y="295" width="610" height="60" rx="15"/>
+  </g>
+  <g fill="#fff" font-family="Arial" font-size="34" font-weight="700">
+    <text x="400" y="136" text-anchor="middle">BPE + Transformer LM</text>
+    <text x="400" y="236" text-anchor="middle">Attention + AdamW</text>
+    <text x="400" y="336" text-anchor="middle">Train + Generate</text>
+  </g>
+</svg>
