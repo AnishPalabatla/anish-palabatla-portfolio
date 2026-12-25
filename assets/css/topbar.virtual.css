@@ -679,3 +679,88 @@
 .theme-purple .post-grid .post-category {
   color: #52505e;
 }
+
+.page-blog .post-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, 320px) !important;
+  gap: 32px 24px !important;
+  justify-content: center !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+}
+
+.page-blog .post-grid > [class*="col-"] {
+  width: 320px !important;
+  max-width: 320px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.page-blog .project-card {
+  width: 320px !important;
+  height: 480px !important;
+  min-height: 480px !important;
+  max-width: 320px !important;
+  margin: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  overflow: hidden;
+  border: 0;
+  vertical-align: top;
+}
+
+.page-blog .project-card .custom-box-project {
+  flex: 0 0 220px !important;
+  width: 320px !important;
+  height: 220px !important;
+  min-height: 220px !important;
+  max-height: 220px !important;
+  margin: 0 !important;
+  border-radius: 0;
+  overflow: hidden;
+}
+
+.page-blog .project-card .custom-box-project > img {
+  width: 320px !important;
+  height: 220px !important;
+  max-width: 320px !important;
+  max-height: 220px !important;
+  object-fit: cover !important;
+  object-position: center;
+  margin: 0 !important;
+  border-radius: 0;
+}
+
+.page-blog .project-card .project-caption {
+  flex: 0 0 260px !important;
+  width: 320px !important;
+  height: 260px !important;
+  min-height: 260px !important;
+  max-height: 260px !important;
+  margin: 0 !important;
+  box-sizing: border-box;
+  border: 2px solid #747474;
+  border-top: 0;
+  border-radius: 0 0 12px 12px;
+  display: flex !important;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.page-blog .project-card .post-title {
+  display: block !important;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 991.98px) {
+  .page-blog .post-grid {
+    grid-template-columns: repeat(2, 320px) !important;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .page-blog .post-grid {
+    grid-template-columns: 320px !important;
+  }
+}
