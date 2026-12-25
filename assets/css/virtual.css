@@ -139,6 +139,60 @@ a:hover, a:active {
   display: none !important;
 }
 
+.post-grid > [class*="col-"] {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+}
+
+.post-grid .project-card {
+  width: 320px !important;
+  height: 480px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  margin: 2rem auto !important;
+  overflow: hidden;
+  border-radius: 12px;
+  vertical-align: top;
+}
+
+.post-grid .project-card .custom-box-project {
+  flex: 0 0 220px;
+  width: 100% !important;
+  height: 220px !important;
+  overflow: hidden;
+  border-radius: 0;
+}
+
+.post-grid .project-card .custom-box-project > img {
+  width: 100% !important;
+  height: 220px !important;
+  max-width: none !important;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.post-grid .project-card .project-caption {
+  flex: 1 1 260px;
+  height: 260px !important;
+  min-height: 260px !important;
+  margin: 0 !important;
+  padding: 16px !important;
+  box-sizing: border-box;
+  display: flex !important;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 2px solid #747474;
+  border-top: 0;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+.post-grid .project-card .post-title {
+  display: block;
+  margin: 0;
+}
+
 
 
 
