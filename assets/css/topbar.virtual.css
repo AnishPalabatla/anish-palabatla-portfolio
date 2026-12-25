@@ -680,6 +680,23 @@
   color: #52505e;
 }
 
+.page-about .row {
+  align-items: flex-start;
+}
+
+.page-about .about-photo-column {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+.page-about .about-photo-column .img-place {
+  margin: 0 auto 0 0;
+}
+
+.page-about .about-content-column {
+  padding-top: 0;
+}
+
 .page-blog .post-grid {
   display: grid !important;
   grid-template-columns: repeat(3, 320px) !important;
