@@ -119,7 +119,12 @@ a:hover, a:active {
 }
 .custom-box-project {
   position: relative;
-  display: inline-block;
+  display: block;
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
 }
 
 .custom-box-project > img {
@@ -127,15 +132,11 @@ a:hover, a:active {
   height: 220px !important;
   object-fit: cover;
   object-position: center;
+  border-radius: 0;
 }
 
 .custom-box-project::before {
-  top: -25px !important;
-  left: 25px !important;
-  width: 100% !important;
-    height: 100% !important;
-
-  /* Add !important to any style being overridden */
+  display: none !important;
 }
 
 

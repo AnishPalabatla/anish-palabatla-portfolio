@@ -448,6 +448,10 @@
 
 .post-grid .card {
     margin: 2rem auto;
+    width: 320px;
+    height: 480px;
+    display: flex;
+    flex-direction: column;
     max-width: 320px;
     border: 0;
     background-color: #fff;
@@ -462,7 +466,9 @@
 }
 
 .post-grid .card .caption {
-    padding: 0px 16px;
+    height: 260px !important;
+    box-sizing: border-box;
+    padding: 16px;
 }
 
 .post-grid .post-category {
@@ -472,7 +478,7 @@
 }
 
 .post-grid .post-title {
-    display: table-row;
+    display: block;
     color: #6c727c;
     font-weight: 500;
     font-size: 17px;
