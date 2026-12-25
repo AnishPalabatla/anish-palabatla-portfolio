@@ -122,6 +122,12 @@ a:hover, a:active {
   display: inline-block;
 }
 
+.custom-box-project > img {
+  width: 100% !important;
+  height: 220px !important;
+  object-fit: cover;
+  object-position: center;
+}
 
 .custom-box-project::before {
   top: -25px !important;
